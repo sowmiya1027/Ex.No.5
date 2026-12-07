@@ -2,10 +2,8 @@
 ## Name: Sowmiya R
 ## Reg No: 212225040420
 
-
 ## Aim:
 To compare different prompting techniques and evaluate their effectiveness in solving real-world engineering problems by using a problem selected from a student's 3rd-year or final-year project work. 
-
 
 ## Project Title:
 Intelligent Food Spoilage Prediction System
@@ -32,9 +30,7 @@ When abnormal storage conditions are detected, the system generates an alert to 
 7. To implement and test the proposed system using Python.
 8. To understand prompt chaining through multiple engineering problem-solving stages.
 
-
 ##  Prompt chaining with different prompting techniques
-
 The following prompts must be executed sequentially. Use the previous stage's output as context for the next stage.
 
 # 1. Zero-shot Prompting
@@ -50,7 +46,6 @@ Identify the major causes of food spoilage in supermarkets and cold storage ware
 - Problems in traditional storage.
 - Need for an intelligent system.
 - Proposed solution.
-
 
 # 2. Persona Prompting
 ### Stage 2: Requirement Analysis
@@ -131,7 +126,6 @@ Develop a step-by-step algorithm for the Intelligent Food Spoilage Prediction Sy
 Create a flowchart for the Intelligent Food Spoilage Prediction System based on the algorithm. Show sensor initialization, data collection, validation, machine learning prediction, risk classification and alert generation. Include decision branches for high, medium and low spoilage risk.
 
 **Expected Output:**
-
 <img width="709" height="800" alt="image" src="https://github.com/user-attachments/assets/aeeed594-9ad7-4b44-b00b-bc7d60bee74d" />
 
 # 6. Contextual Prompting
@@ -161,7 +155,7 @@ The Python program should:
 | Humidity         | 85%        |
 | Storage Duration | 5 days     |
 
-**Illustrative output:**
+**sample output:**
 
 ```
 Food Spoilage Prediction System
@@ -226,8 +220,6 @@ A complete project report containing all the development stages and implementati
 
 ##  Comparison of Prompting Techniques
 
-
-
 | Stage                  | Prompting Technique        | Main Purpose                                                                   |
 | ---------------------- | -------------------------- | ------------------------------------------------------------------------------ |
 | Problem Identification | Zero-shot Prompting        | Identify food spoilage problems and suggest a solution without examples.       |
@@ -241,8 +233,6 @@ A complete project report containing all the development stages and implementati
 
 
 ## Comparison of AI Tools
-
-
 | Evaluation Criteria  | ChatGPT                                   | Microsoft Copilot                            |
 | -------------------- | ----------------------------------------- | -------------------------------------------- |
 | Requirement Analysis | Provides detailed structured requirements | Provides clear requirement summaries         |
@@ -253,5 +243,4 @@ A complete project report containing all the development stages and implementati
 | Documentation        | Produces well-organized project reports   | Helps prepare concise documentation          |
 
 ## RESULT
-
 The Intelligent Food Spoilage Prediction System was successfully explored using eight different prompting techniques. The experiment demonstrated how different prompting techniques influence the quality, accuracy, clarity and completeness of AI-generated responses across various stages of engineering problem-solving.
