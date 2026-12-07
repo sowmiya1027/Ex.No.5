@@ -10,7 +10,7 @@ To compare different prompting techniques and evaluate their effectiveness in so
 ## Project Title:
 Intelligent Food Spoilage Prediction System
 
-<img width="1535" height="1024" alt="image" src="https://github.com/user-attachments/assets/f08945d5-51c6-4371-84df-e34f21b9d486" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/f08945d5-51c6-4371-84df-e34f21b9d486" />
 
 ## Scenario
 
@@ -240,7 +240,7 @@ A complete project report containing all the development stages and implementati
 | Project Documentation  | Template-based Prompting   | Generate complete documentation using a predefined format.                     |
 
 
-## Comparison of AI Tools**
+## Comparison of AI Tools
 
 
 | Evaluation Criteria  | ChatGPT                                   | Microsoft Copilot                            |
